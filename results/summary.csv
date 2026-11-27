@@ -1,0 +1,8 @@
+set,indexed_documents,positive_processes,rule_alerts,rule_process_recall,llm_evidence_coverage,llm_true_positive,llm_false_positive,llm_inconclusive
+set01,1713327,8,9,0.8750,1.0000,9,0,0
+set02,2425582,3,2,1.0000,1.0000,0,2,0
+set03,1622572,40,21,0.5500,1.0000,21,0,0
+set04,1620219,3,2,1.0000,1.0000,0,1,1
+set05,1686299,19,10,0.5789,1.0000,8,1,1
+set06,1763042,10,8,0.9000,1.0000,6,0,2
+

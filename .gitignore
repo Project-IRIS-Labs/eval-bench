@@ -1,0 +1,13 @@
+release-assets/
+downloads/
+*.jsonl
+*.jsonl.gz
+*.jsonl.zst
+*.tar
+*.tar.gz
+*.tar.zst
+*.part-*
+__pycache__/
+*.py[cod]
+.venv/
+

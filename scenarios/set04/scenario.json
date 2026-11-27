@@ -1,0 +1,13 @@
+{
+  "id": "set04",
+  "index": "dedale-winlogbeat-final-11pc-5h-set04",
+  "start": "2025-01-09T08:00:00Z",
+  "end": "2025-01-09T13:00:00Z",
+  "attack_host": "CLIENT1.breach.local",
+  "indexed_documents": 1620219,
+  "class1_records": 193,
+  "positive_processes": 3,
+  "first_class1": "2025-01-09T08:23:52.159Z",
+  "last_class1": "2025-01-09T11:00:07.091Z"
+}
+

@@ -1,0 +1,379 @@
+{
+  "metric_warning": "LLM does not create a first-stage alert when every Sigma rule misses an attack. Evidence coverage is not first-stage recall.",
+  "sets": [
+    {
+      "set": "set01",
+      "index": "dedale-winlogbeat-final-11pc-5h-set01",
+      "attack_host": "CLIENT2.breach.local",
+      "window": {
+        "start": "2025-01-06T09:00:00Z",
+        "end": "2025-01-06T14:00:00Z"
+      },
+      "ground_truth": {
+        "class1_records": 432,
+        "positive_processes": 8
+      },
+      "rule_only": {
+        "raw_matches": 9,
+        "grouped_alerts": 9,
+        "alert_truth": {
+          "unknown": 1,
+          "malicious": 8
+        },
+        "matched_positive_processes": 7,
+        "process_recall": 0.875,
+        "elapsed_seconds": 8.529
+      },
+      "rule_plus_llm": {
+        "ledger_rows": 9,
+        "errors": 0,
+        "verdicts": {
+          "true_positive": 9
+        },
+        "stop_reasons": {
+          "sufficient_evidence": 9
+        },
+        "stages": 9,
+        "tool_calls": 53,
+        "evidence_events": 50,
+        "elapsed_seconds": 5893.795,
+        "evaluable_alerts": 8,
+        "unknown_alerts": 1,
+        "abstained_alerts": 0,
+        "classified_alerts": 8,
+        "confusion": {
+          "tp": 8
+        },
+        "classification_coverage": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "accuracy": 1.0,
+        "f1": 1.0,
+        "visible_positive_processes": 8,
+        "evidence_process_coverage": 1.0,
+        "first_stage_recall_gain_percentage_points": 0.0,
+        "evidence_coverage_gain_percentage_points": 12.5
+      }
+    },
+    {
+      "set": "set02",
+      "index": "dedale-winlogbeat-final-11pc-5h-set02",
+      "attack_host": "CLIENT2.breach.local",
+      "window": {
+        "start": "2025-01-07T08:00:00Z",
+        "end": "2025-01-07T13:00:00Z"
+      },
+      "ground_truth": {
+        "class1_records": 193,
+        "positive_processes": 3
+      },
+      "rule_only": {
+        "raw_matches": 2,
+        "grouped_alerts": 2,
+        "alert_truth": {
+          "malicious": 2
+        },
+        "matched_positive_processes": 3,
+        "process_recall": 1.0,
+        "elapsed_seconds": 9.856
+      },
+      "rule_plus_llm": {
+        "ledger_rows": 2,
+        "errors": 0,
+        "verdicts": {
+          "false_positive": 2
+        },
+        "stop_reasons": {
+          "sufficient_evidence": 2
+        },
+        "stages": 2,
+        "tool_calls": 9,
+        "evidence_events": 12,
+        "elapsed_seconds": 1342.127,
+        "evaluable_alerts": 2,
+        "unknown_alerts": 0,
+        "abstained_alerts": 0,
+        "classified_alerts": 2,
+        "confusion": {
+          "fn": 2
+        },
+        "classification_coverage": 1.0,
+        "precision": null,
+        "recall": 0.0,
+        "accuracy": 0.0,
+        "f1": 0.0,
+        "visible_positive_processes": 3,
+        "evidence_process_coverage": 1.0,
+        "first_stage_recall_gain_percentage_points": 0.0,
+        "evidence_coverage_gain_percentage_points": 0.0
+      }
+    },
+    {
+      "set": "set03",
+      "index": "dedale-winlogbeat-final-11pc-5h-set03",
+      "attack_host": "CLIENT2.breach.local",
+      "window": {
+        "start": "2025-01-08T14:00:00Z",
+        "end": "2025-01-08T19:00:00Z"
+      },
+      "ground_truth": {
+        "class1_records": 7006,
+        "positive_processes": 40
+      },
+      "rule_only": {
+        "raw_matches": 21,
+        "grouped_alerts": 21,
+        "alert_truth": {
+          "malicious": 21
+        },
+        "matched_positive_processes": 22,
+        "process_recall": 0.55,
+        "elapsed_seconds": 8.279
+      },
+      "rule_plus_llm": {
+        "ledger_rows": 21,
+        "errors": 0,
+        "verdicts": {
+          "true_positive": 21
+        },
+        "stop_reasons": {
+          "sufficient_evidence": 21
+        },
+        "stages": 21,
+        "tool_calls": 124,
+        "evidence_events": 126,
+        "elapsed_seconds": 14837.015,
+        "evaluable_alerts": 21,
+        "unknown_alerts": 0,
+        "abstained_alerts": 0,
+        "classified_alerts": 21,
+        "confusion": {
+          "tp": 21
+        },
+        "classification_coverage": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "accuracy": 1.0,
+        "f1": 1.0,
+        "visible_positive_processes": 40,
+        "evidence_process_coverage": 1.0,
+        "first_stage_recall_gain_percentage_points": 0.0,
+        "evidence_coverage_gain_percentage_points": 45.0
+      }
+    },
+    {
+      "set": "set04",
+      "index": "dedale-winlogbeat-final-11pc-5h-set04",
+      "attack_host": "CLIENT1.breach.local",
+      "window": {
+        "start": "2025-01-09T08:00:00Z",
+        "end": "2025-01-09T13:00:00Z"
+      },
+      "ground_truth": {
+        "class1_records": 193,
+        "positive_processes": 3
+      },
+      "rule_only": {
+        "raw_matches": 2,
+        "grouped_alerts": 2,
+        "alert_truth": {
+          "malicious": 2
+        },
+        "matched_positive_processes": 3,
+        "process_recall": 1.0,
+        "elapsed_seconds": 9.412
+      },
+      "rule_plus_llm": {
+        "ledger_rows": 2,
+        "errors": 0,
+        "verdicts": {
+          "inconclusive": 1,
+          "false_positive": 1
+        },
+        "stop_reasons": {
+          "sufficient_evidence": 2
+        },
+        "stages": 2,
+        "tool_calls": 9,
+        "evidence_events": 12,
+        "elapsed_seconds": 1347.876,
+        "evaluable_alerts": 2,
+        "unknown_alerts": 0,
+        "abstained_alerts": 1,
+        "classified_alerts": 1,
+        "confusion": {
+          "fn": 1
+        },
+        "classification_coverage": 0.5,
+        "precision": null,
+        "recall": 0.0,
+        "accuracy": 0.0,
+        "f1": 0.0,
+        "visible_positive_processes": 3,
+        "evidence_process_coverage": 1.0,
+        "first_stage_recall_gain_percentage_points": 0.0,
+        "evidence_coverage_gain_percentage_points": 0.0
+      }
+    },
+    {
+      "set": "set05",
+      "index": "dedale-winlogbeat-final-11pc-5h-set05",
+      "attack_host": "CLIENT1.breach.local",
+      "window": {
+        "start": "2025-01-10T08:00:00Z",
+        "end": "2025-01-10T13:00:00Z"
+      },
+      "ground_truth": {
+        "class1_records": 611,
+        "positive_processes": 19
+      },
+      "rule_only": {
+        "raw_matches": 10,
+        "grouped_alerts": 10,
+        "alert_truth": {
+          "malicious": 10
+        },
+        "matched_positive_processes": 11,
+        "process_recall": 0.5789,
+        "elapsed_seconds": 9.546
+      },
+      "rule_plus_llm": {
+        "ledger_rows": 10,
+        "errors": 0,
+        "verdicts": {
+          "inconclusive": 1,
+          "false_positive": 1,
+          "true_positive": 8
+        },
+        "stop_reasons": {
+          "sufficient_evidence": 10
+        },
+        "stages": 10,
+        "tool_calls": 63,
+        "evidence_events": 60,
+        "elapsed_seconds": 7050.103,
+        "evaluable_alerts": 10,
+        "unknown_alerts": 0,
+        "abstained_alerts": 1,
+        "classified_alerts": 9,
+        "confusion": {
+          "fn": 1,
+          "tp": 8
+        },
+        "classification_coverage": 0.9,
+        "precision": 1.0,
+        "recall": 0.8889,
+        "accuracy": 0.8889,
+        "f1": 0.9412,
+        "visible_positive_processes": 19,
+        "evidence_process_coverage": 1.0,
+        "first_stage_recall_gain_percentage_points": 0.0,
+        "evidence_coverage_gain_percentage_points": 42.11
+      }
+    },
+    {
+      "set": "set06",
+      "index": "dedale-winlogbeat-final-11pc-5h-set06",
+      "attack_host": "CLIENT1.breach.local",
+      "window": {
+        "start": "2025-01-13T08:00:00Z",
+        "end": "2025-01-13T13:00:00Z"
+      },
+      "ground_truth": {
+        "class1_records": 312,
+        "positive_processes": 10
+      },
+      "rule_only": {
+        "raw_matches": 8,
+        "grouped_alerts": 8,
+        "alert_truth": {
+          "malicious": 8
+        },
+        "matched_positive_processes": 9,
+        "process_recall": 0.9,
+        "elapsed_seconds": 9.702
+      },
+      "rule_plus_llm": {
+        "ledger_rows": 8,
+        "errors": 0,
+        "verdicts": {
+          "inconclusive": 2,
+          "true_positive": 6
+        },
+        "stop_reasons": {
+          "sufficient_evidence": 8
+        },
+        "stages": 8,
+        "tool_calls": 40,
+        "evidence_events": 48,
+        "elapsed_seconds": 5461.139,
+        "evaluable_alerts": 8,
+        "unknown_alerts": 0,
+        "abstained_alerts": 2,
+        "classified_alerts": 6,
+        "confusion": {
+          "tp": 6
+        },
+        "classification_coverage": 0.75,
+        "precision": 1.0,
+        "recall": 1.0,
+        "accuracy": 1.0,
+        "f1": 1.0,
+        "visible_positive_processes": 10,
+        "evidence_process_coverage": 1.0,
+        "first_stage_recall_gain_percentage_points": 0.0,
+        "evidence_coverage_gain_percentage_points": 10.0
+      }
+    }
+  ],
+  "aggregate": {
+    "sets": 6,
+    "documents_note": "Use build verification reports for indexed document totals.",
+    "ground_truth_positive_processes": 83,
+    "rule_only": {
+      "raw_matches": 52,
+      "grouped_alerts": 52,
+      "alert_truth": {
+        "unknown": 1,
+        "malicious": 51
+      },
+      "matched_positive_processes": 55,
+      "process_recall": 0.6627,
+      "elapsed_seconds": 55.324
+    },
+    "rule_plus_llm": {
+      "verdicts": {
+        "true_positive": 44,
+        "false_positive": 4,
+        "inconclusive": 4
+      },
+      "confusion": {
+        "tp": 43,
+        "fn": 4
+      },
+      "evaluable_alerts": 51,
+      "unknown_alerts": 1,
+      "abstained_alerts": 4,
+      "classified_alerts": 47,
+      "classification_coverage": 0.9216,
+      "malicious_confirmation_rate_including_abstentions": 0.8431,
+      "benign_alerts": 0,
+      "precision_interpretation": "not_generalizable_without_benign_alerts",
+      "precision": 1.0,
+      "recall": 0.9149,
+      "accuracy": 0.9149,
+      "f1": 0.9556,
+      "errors": 0,
+      "stages": 52,
+      "tool_calls": 298,
+      "evidence_events": 308,
+      "visible_positive_processes": 83,
+      "evidence_process_coverage": 1.0,
+      "first_stage_recall_gain_percentage_points": 0.0,
+      "evidence_coverage_gain_percentage_points": 33.73,
+      "elapsed_seconds": 35932.055,
+      "relative_runtime_multiplier": 649.48,
+      "throughput_alerts_per_hour": 5.21
+    }
+  }
+}

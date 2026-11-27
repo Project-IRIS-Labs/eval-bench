@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "name": "DEDALE Windows final six-set evaluation",
+  "time_zone": "UTC",
+  "normal_hosts": [
+    "CLIENT3.breach.local",
+    "CLIENT4.breach.local",
+    "CLIENT5.breach.local",
+    "CLIENT6.breach.local",
+    "CLIENT7.breach.local",
+    "CLIENT8.breach.local",
+    "CLIENT9.breach.local",
+    "CLIENT10.breach.local",
+    "CLIENT11.breach.local",
+    "CLIENT12.breach.local"
+  ],
+  "ground_truth_policy": "labels are joined only after rule and LLM investigation",
+  "sets": [
+    {
+      "id": "set01",
+      "metadata": "set01/scenario.json"
+    },
+    {
+      "id": "set02",
+      "metadata": "set02/scenario.json"
+    },
+    {
+      "id": "set03",
+      "metadata": "set03/scenario.json"
+    },
+    {
+      "id": "set04",
+      "metadata": "set04/scenario.json"
+    },
+    {
+      "id": "set05",
+      "metadata": "set05/scenario.json"
+    },
+    {
+      "id": "set06",
+      "metadata": "set06/scenario.json"
+    }
+  ],
+  "totals": {
+    "sets": 6,
+    "hours": 30,
+    "indexed_documents": 10831041,
+    "class1_records": 8747,
+    "positive_processes": 83
+  }
+}
+

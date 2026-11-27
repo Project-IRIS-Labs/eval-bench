@@ -45,7 +45,9 @@ gh release download eval-v1.0.0 \
   --dir downloads
 ```
 
-분할 파일은 같은 접두사의 `part-*`를 결합한 뒤 해시를 검증한다. 실제 Release가 게시되기 전까지는 [`docs/dataset.md`](docs/dataset.md)의 DEDALE 원본 링크와 시나리오 메타데이터를 사용한다.
+분할 파일은 같은 접두사의 `part-*`를 결합한 뒤 해시를 검증한다. DEDALE 원본 DOI와 시나리오 구성은 [`docs/dataset.md`](docs/dataset.md)에서 확인한다.
+
+현재 공개 데이터셋: [IRIS Evaluation Dataset v1.0.0](https://github.com/Project-IRIS-Labs/eval-bench/releases/tag/eval-v1.0.0)
 
 ## 검증
 

@@ -7,7 +7,7 @@ SET_NAME="$(basename "$(realpath "$SOURCE_DIR")")"
 ARCHIVE="$OUTPUT_DIR/iris-eval-$SET_NAME.tar.zst"
 
 mkdir -p "$OUTPUT_DIR"
-tar -I 'zstd -19 -T0' -cf "$ARCHIVE" -C "$(dirname "$SOURCE_DIR")" "$SET_NAME"
+tar -I 'zstd -10 -T0' -cf "$ARCHIVE" -C "$(dirname "$SOURCE_DIR")" "$SET_NAME"
 
 SIZE="$(stat -c %s "$ARCHIVE")"
 LIMIT=$((1900 * 1024 * 1024))

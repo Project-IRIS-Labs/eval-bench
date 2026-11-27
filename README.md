@@ -53,6 +53,19 @@ gh release download eval-v1.0.0 \
 python3 scripts/validate_repository.py
 ```
 
+## Release 파일 생성
+
+Elasticsearch에 구성된 6개 평가 인덱스를 세트별로 추출하고 압축한다.
+
+```bash
+export IRIS_ES_API_KEY_FILE=/secure/path/elasticsearch_readonly_key
+export IRIS_LABEL_DIR=/secure/path/final_eval_labels
+export IRIS_EXPORT_JOBS=2
+bash scripts/export_release_sets.sh /path/to/release-work
+```
+
+각 세트의 실제 JSONL 행 수를 `scenario.json`의 `indexed_documents`와 비교한다. 검증이 끝난 파일은 `release-work/assets`에 1,900MiB 이하의 Release 자산과 `SHA256SUMS`로 생성된다.
+
 ## Dataset attribution
 
 이 평가 자료는 [DEDALE dataset](https://dedale.inria.fr/download.html)을 기반으로 한다. DEDALE은 재배포를 허용하지만 모든 사용과 재배포에 데이터셋 인용과 공식 페이지 링크를 요구한다. 자세한 내용은 [`DATA_LICENSE.md`](DATA_LICENSE.md)에 있다.

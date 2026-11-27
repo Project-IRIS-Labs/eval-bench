@@ -9,6 +9,7 @@ iris-eval-set03.tar.zst
 iris-eval-set04.tar.zst
 iris-eval-set05.tar.zst
 iris-eval-set06.tar.zst
+iris-eval-ground-truth.tar.zst
 SHA256SUMS
 ```
 
